@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/Naive Bayes.md",
+                "file": "Notes/Discriminative vs Generative Algorithms.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Naive Bayes"
+              "title": "Discriminative vs Generative Algorithms"
             }
           }
         ]
@@ -216,18 +216,19 @@
   },
   "active": "56aa775139ff24cf",
   "lastOpenFiles": [
-    "HOME.md",
+    "Notes/Parametric vs non-parametric Models.md",
+    "Notes/Supervised Learning.md",
     "Notes/Naive Bayes.md",
+    "Superposistion.md",
+    "HOME.md",
     "Naive Bayes.md",
     "Pasted image 20261125125023.png",
-    "Notes/Parametric vs non-parametric Models.md",
     "Notes/Hierarchical Clustering.md",
     "Notes/Discriminative vs Generative Algorithms.md",
     "Images/Pasted image 20261125125023.png",
     "Notes/Clustering.md",
     "Untitled.md",
     "Discriminative vs Generative Algorithms.md",
-    "Notes/Supervised Learning.md",
     "Parametric vs non-parametric Models.md",
     "Notes/Bayes Theorem.md",
     "Notes/P-value.md",
@@ -247,7 +248,6 @@
     "Notes/K-means Algorithm.md~",
     "Hierarchical Clustering.md",
     "Clustering.md",
-    "Notes/K-nearest Neighbors.md",
     "Lecture Material/Semester 3/signalbehandling/Slides/lektion 8 - Introduktion til IIR filtre.pdf",
     "Lecture Material/Semester 7/ssp/Model-based (parametric) spectral estimation.pdf",
     "Lecture Material/Semester 7/ssp/Lektion 9 slides.pdf",
