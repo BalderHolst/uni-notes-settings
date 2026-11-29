@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "ce07f63cc11f6cae",
+        "id": "4509724f8bf84da7",
         "type": "tabs",
         "children": [
           {
-            "id": "56aa775139ff24cf",
+            "id": "e7a7b303c61786dc",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/Discriminative vs Generative Algorithms.md",
-                "mode": "source",
+                "file": "Notes/Observers.md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Discriminative vs Generative Algorithms"
+              "title": "Observers"
             }
           }
         ]
@@ -214,17 +214,21 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "56aa775139ff24cf",
+  "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "Notes/Observability.md",
+    "External/Kasper's Notes/Uni/Notes/NewNotes/source and acknowledments.md",
+    "External/Kasper's Notes/Uni/Notes/NewNotes/2 pi cams setup.md",
+    "Notes/Observers.md",
+    "HOME.md",
+    "Notes/Discriminative vs Generative Algorithms.md",
     "Notes/Parametric vs non-parametric Models.md",
     "Notes/Supervised Learning.md",
     "Notes/Naive Bayes.md",
     "Superposistion.md",
-    "HOME.md",
     "Naive Bayes.md",
     "Pasted image 20261125125023.png",
     "Notes/Hierarchical Clustering.md",
-    "Notes/Discriminative vs Generative Algorithms.md",
     "Images/Pasted image 20261125125023.png",
     "Notes/Clustering.md",
     "Untitled.md",
@@ -243,11 +247,7 @@
     "Lecture Material/Semester 5/intelligent-systems/lecture8b.pdf",
     "Notes/Machine Learning.md",
     "Lecture Material/Semester 7/statistics/Clustering algorithms.pdf",
-    "Notes/Gaussian Mixture Model Clustering.md",
-    "Notes/K-means Algorithm.md",
     "Notes/K-means Algorithm.md~",
-    "Hierarchical Clustering.md",
-    "Clustering.md",
     "Lecture Material/Semester 3/signalbehandling/Slides/lektion 8 - Introduktion til IIR filtre.pdf",
     "Lecture Material/Semester 7/ssp/Model-based (parametric) spectral estimation.pdf",
     "Lecture Material/Semester 7/ssp/Lektion 9 slides.pdf",
