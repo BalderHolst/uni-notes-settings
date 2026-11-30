@@ -34,21 +34,9 @@
               "icon": "lucide-file",
               "title": "Frequency Domain System Identification"
             }
-          },
-          {
-            "id": "6840ab320bce9048",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "Lecture Material/Semester 7/ssp/Lektion 10 slides.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "Lektion 10 slides"
-            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -111,7 +99,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 464.03106689453125
+    "width": 464.03106689453125,
+    "collapsed": true
   },
   "right": {
     "id": "5c628f1454f33c40",
@@ -240,9 +229,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "6840ab320bce9048",
+  "active": "b4160b6b4e2ff804",
   "lastOpenFiles": [
+    "Lecture Material/Semester 7/ssp/Lektion 10 slides.pdf",
+    "One sided PSD.md",
     "Frequency Domain System Identification.md",
+    "Pasted image 20261130084857.png",
+    "Pasted image 20261130084211.png",
     "HOME.md",
     "Notes/Observers.md",
     "Notes/Observability.md",
@@ -269,9 +262,7 @@
     "Notes/Gausian Process.md",
     "Notes/Logistic Regression.md",
     "Notes/Supervised Learning.md~",
-    "Notes/Unsupervised Learning.md",
     "Lecture Material/Semester 5/intelligent-systems/lecture8b.pdf",
-    "Notes/Machine Learning.md",
     "Lecture Material/Semester 7/statistics/Clustering algorithms.pdf",
     "Notes/K-means Algorithm.md~",
     "Lecture Material/Semester 3/signalbehandling/Slides/lektion 8 - Introduktion til IIR filtre.pdf",
@@ -279,15 +270,12 @@
     "Lecture Material/Semester 7/ssp/Lektion 9 slides.pdf",
     "Lecture Material/Semester 7/statistics/Lektion 11 slides.pdf",
     "Lecture Material/Semester 7/statistics/Two-population classification Training data, New data, Procedures.pdf",
-    "Notes/Observers.md~",
     "External/Kasper's Notes/Misc og Links/Pasted image 20261113132337.png",
     "Pasted image 20261112130538.png",
     "Pasted image 20261109093216.png",
     "Pasted image 20261104133329.png",
     "Pasted image 20261104125827.png",
     "External/Kasper's Notes/Misc og Links/Pasted image 20261101131045.png",
-    "External/Kasper's Notes/Misc og Links/Pasted image 20261101130918.png",
-    "Images/Pasted image 20261102082631.png",
     "Untitled.canvas"
   ]
 }
