@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/ROC Curve.md",
-                "mode": "preview",
+                "file": "Notes/Gausian Process.md",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ROC Curve"
+              "title": "Gausian Process"
             }
           }
         ]
@@ -216,6 +216,11 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "Notes/L2 (Ridge Regularization).md",
+    "Notes/L1 (Lasso Regularization).md",
+    "Notes/Logistic Regression.md",
+    "Notes/Logistisk vækst.md",
+    "Notes/ROC Curve.md",
     "Notes/Linear Regression.md",
     "Notes/Best Seperation (SVM).md",
     "HOME.md",
@@ -242,11 +247,6 @@
     "Parametric vs non-parametric Models.md",
     "Notes/Bayes Theorem.md",
     "Notes/P-value.md",
-    "Notes/Particle Filtering.md",
-    "Notes/Hvordan skriver man en videnskabelig artikel.md",
-    "Notes/Dynamic Bayesian Networks.md",
-    "Notes/Bayesian Networks.md",
-    "Notes/Gausian Process.md",
     "Notes/Supervised Learning.md~",
     "Lecture Material/Semester 5/intelligent-systems/lecture8b.pdf",
     "Lecture Material/Semester 7/statistics/Clustering algorithms.pdf",
