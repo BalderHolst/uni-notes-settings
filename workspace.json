@@ -23,12 +23,14 @@
             "id": "38a48abbce304156",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "Lecture Material/Semester 7/cas/CAS-2026-Lecture5-LectureNotes.pdf"
+                "file": "Notes/Omvendt funktion.md",
+                "mode": "preview",
+                "source": false
               },
-              "icon": "lucide-file-text",
-              "title": "CAS-2026-Lecture5-LectureNotes"
+              "icon": "lucide-file",
+              "title": "Omvendt funktion"
             }
           }
         ],
@@ -64,7 +66,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "evidence",
+                "query": "kæde",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -91,11 +93,12 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
-    "width": 464.03106689453125
+    "width": 464.03106689453125,
+    "collapsed": true
   },
   "right": {
     "id": "5c628f1454f33c40",
@@ -226,6 +229,10 @@
   },
   "active": "38a48abbce304156",
   "lastOpenFiles": [
+    "Notes/Omvendt funktion.md~",
+    "Notes/Differentiation af funktioner med to variable.md",
+    "Notes/Differentiation af funktioner med to variable.md~",
+    "Lecture Material/Semester 7/cas/CAS-2026-Lecture5-LectureNotes.pdf",
     "Lecture Material/Semester 7/cas/CAS-2026-Lecture5-tracking.pdf",
     "Lecture Material/Semester 7/cas/CAS-2026-Lecture4-LectureNotes.pdf",
     "Lecture Material/Semester 7/cas/CAS-2026-Lecture6-LectureNotes.pdf",
@@ -235,9 +242,6 @@
     "HOME.md",
     "Lecture Material/Semester 7/cas/CAS-2026-Lecture9-exercises.pdf",
     "Lecture Material/Semester 7/cas/CAS-2026-Lecture3-PID.pdf",
-    "Lecture Material/Semester 7/cas/CAS-2025-exam(re).pdf",
-    "Lecture Material/Semester 7/cas/CAS-2024-exam(re).pdf",
-    "Lecture Material/Semester 7/cas/CAS-2023-exam(re).pdf",
     "Notes/Disturbance Rejection.md",
     "Notes/Naive Bayes.md",
     "Notes/Gausian Process.md",
@@ -265,7 +269,6 @@
     "Notes/Hierarchical Clustering.md",
     "Images/Pasted image 20261125125023.png",
     "Notes/Clustering.md",
-    "Discriminative vs Generative Algorithms.md",
     "External/Kasper's Notes/Misc og Links/Pasted image 20261113132337.png",
     "Pasted image 20261112130538.png",
     "Pasted image 20261109093216.png",
