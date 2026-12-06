@@ -13,13 +13,26 @@
             "state": {
               "type": "pdf",
               "state": {
-                "file": "Lecture Material/Semester 7/cas/CAS-2026-Lecture8-LectureNotes.pdf"
+                "file": "Lecture Material/Semester 7/cas/CAS-2026-Lecture4-LectureNotes.pdf"
               },
               "icon": "lucide-file-text",
-              "title": "CAS-2026-Lecture8-LectureNotes"
+              "title": "CAS-2026-Lecture4-LectureNotes"
+            }
+          },
+          {
+            "id": "38a48abbce304156",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "Lecture Material/Semester 7/cas/CAS-2026-Lecture4-LectureNotes.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "CAS-2026-Lecture4-LectureNotes"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -211,20 +224,20 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "382686873e170e98",
+  "active": "38a48abbce304156",
   "lastOpenFiles": [
-    "Lecture Material/Semester 7/cas/CAS-2026-Lecture7-LectureNotes.pdf",
     "Lecture Material/Semester 7/cas/CAS-2026-Lecture6-LectureNotes.pdf",
+    "Lecture Material/Semester 7/cas/CAS-2026-Lecture4-LectureNotes.pdf",
+    "Lecture Material/Semester 7/cas/CAS-2026-Lecture8-LectureNotes.pdf",
+    "Lecture Material/Semester 7/cas/CAS-2026-Lecture7-LectureNotes.pdf",
     "Lecture Material/Semester 7/cas/CAS-2026-Lecture6-exercises.pdf",
     "Lecture Material/Semester 7/cas/CAS-2026-Lecture5-tracking.pdf",
     "HOME.md",
-    "Lecture Material/Semester 7/cas/CAS-2026-Lecture8-LectureNotes.pdf",
     "Lecture Material/Semester 7/cas/CAS-2026-Lecture9-exercises.pdf",
     "Lecture Material/Semester 7/cas/CAS-2026-Lecture3-PID.pdf",
     "Lecture Material/Semester 7/cas/CAS-2025-exam(re).pdf",
     "Lecture Material/Semester 7/cas/CAS-2024-exam(re).pdf",
     "Lecture Material/Semester 7/cas/CAS-2023-exam(re).pdf",
-    "Lecture Material/Semester 7/cas/CAS-2023-exam.pdf",
     "Notes/Disturbance Rejection.md",
     "Notes/Naive Bayes.md",
     "Notes/Gausian Process.md",
