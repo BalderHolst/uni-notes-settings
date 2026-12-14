@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/WSS.md",
-                "mode": "source",
+                "file": "Notes/Weiner Filter.md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "WSS"
+              "title": "Weiner Filter"
             }
           }
         ]
@@ -216,6 +216,10 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "Lecture Material/Semester 7/ssp/Lektion 4 slides.pdf",
+    "Notes/Weiner Filter.md",
+    "HOME.md",
+    "Notes/WSS.md",
     "External/Kasper's Notes/Uni/Notes/NewNotes/ros2 setup.md",
     "External/Kasper's Notes/Uni/Notes/NewNotes/meeting 14/12-2026.md",
     "External/Kasper's Notes/Uni/Notes/NewNotes/meeting 14",
@@ -230,7 +234,6 @@
     "External/Kasper's Notes/TaskNotes/Tasks/Flash CMD5 with PI OS.md",
     "External/Kasper's Notes/Misc og Links/Pasted image 20261208235837.png",
     "External/Kasper's Notes/Misc og Links/Pasted image 20261208172517.png",
-    "HOME.md",
     "Lecture Material/Semester 7/cas/CAS-2026-Lecture4-LectureNotes.pdf",
     "Lecture Material/Semester 7/cas/CAS-2026-Lecture6-LectureNotes.pdf",
     "Lecture Material/Semester 7/cas/CAS-2026-Lecture5-tracking.pdf",
@@ -251,9 +254,6 @@
     "Notes/Logistisk vækst.md",
     "Notes/ROC Curve.md",
     "Notes/Linear Regression.md",
-    "Notes/Best Seperation (SVM).md",
-    "One sided PSD.md",
-    "Frequency Domain System Identification.md",
     "Pasted image 20261130084857.png",
     "Pasted image 20261130084211.png",
     "Pasted image 20261125125023.png",
