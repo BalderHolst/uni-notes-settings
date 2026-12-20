@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/Weiner Filter.md",
+                "file": "Notes/Kalman Filter.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Weiner Filter"
+              "title": "Kalman Filter"
             }
           }
         ]
@@ -84,7 +84,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 464.03106689453125
+    "width": 464.03106689453125,
+    "collapsed": true
   },
   "right": {
     "id": "5c628f1454f33c40",
@@ -212,8 +213,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "399882d0679f2f8c",
+  "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "Notes/Weiner Filter.md",
     "External/Jacob's Notes/Under-actuated Robotics/Modelling.md",
     "External/Jacob's Notes/Under-actuated Robotics",
     "External/Jacob's Notes/Tips and tricks.md",
@@ -243,7 +245,6 @@
     "External/Jacob's Notes/Signalbehandling/Bilineær z-transformation.md",
     "External/Jacob's Notes/Signalbehandling",
     "External/Jacob's Notes/Scientific Method/Slides/Statistical Methods - When to Use What.md",
-    "External/Jacob's Notes/Scientific Method/Slides/Statistical Methods - When to Use What Extended.md",
     "External/Jacob's Notes/Scientific Method/Slides/Lecture 02 - Scientific presentation.pdf",
     "External/Jacob's Notes/Scientific Method/Slides/Lecture 01.pdf",
     "External/Jacob's Notes/Scientific Method/Slides",
