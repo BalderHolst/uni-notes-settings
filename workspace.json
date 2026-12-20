@@ -80,12 +80,11 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "horizontal",
-    "width": 464.03106689453125,
-    "collapsed": true
+    "width": 464.03106689453125
   },
   "right": {
     "id": "5c628f1454f33c40",
@@ -213,7 +212,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e7a7b303c61786dc",
+  "active": "399882d0679f2f8c",
   "lastOpenFiles": [
     "External/Jacob's Notes/Under-actuated Robotics/Modelling.md",
     "External/Jacob's Notes/Under-actuated Robotics",
