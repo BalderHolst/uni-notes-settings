@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/Wiener Filter.md",
+                "file": "Notes/RLS Adaptive Filters.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Wiener Filter"
+              "title": "RLS Adaptive Filters"
             }
           }
         ]
@@ -215,13 +215,13 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "Notes/Wiener Filter.md",
     "Notes/LMS Adaptive Filters.md",
     "Notes/Non-paramtric PSD Estimation.md",
     "Notes/Parametric PSD Estimation.md",
     "Notes/One sided PSD.md",
     "Notes/Kalman Filter.md",
     "Images/Pasted image 20261005094524.png",
-    "Notes/Wiener Filter.md",
     "External/Jacob's Notes/Under-actuated Robotics/Modelling.md",
     "External/Jacob's Notes/Under-actuated Robotics",
     "External/Jacob's Notes/Tips and tricks.md",
