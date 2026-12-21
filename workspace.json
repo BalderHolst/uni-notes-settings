@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/LMS Adaptive Filters.md",
+                "file": "Notes/Wiener Filter.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "LMS Adaptive Filters"
+              "title": "Wiener Filter"
             }
           }
         ]
@@ -215,12 +215,13 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "Notes/LMS Adaptive Filters.md",
     "Notes/Non-paramtric PSD Estimation.md",
     "Notes/Parametric PSD Estimation.md",
     "Notes/One sided PSD.md",
     "Notes/Kalman Filter.md",
     "Images/Pasted image 20261005094524.png",
-    "Notes/Weiner Filter.md",
+    "Notes/Wiener Filter.md",
     "External/Jacob's Notes/Under-actuated Robotics/Modelling.md",
     "External/Jacob's Notes/Under-actuated Robotics",
     "External/Jacob's Notes/Tips and tricks.md",
@@ -244,7 +245,6 @@
     "External/Jacob's Notes/Signalbehandling/Fejlmuligheder i FFT.md",
     "External/Jacob's Notes/Signalbehandling/Fast Fourier Transform.md",
     "External/Jacob's Notes/Signalbehandling/FIR Filtre",
-    "External/Jacob's Notes/Signalbehandling/Elektroniske filtre.md",
     "External/Jacob's Notes/Signalbehandling",
     "External/Jacob's Notes/Scientific Method/Slides/Lecture 02 - Scientific presentation.pdf",
     "External/Jacob's Notes/Scientific Method/Slides/Lecture 01.pdf",
