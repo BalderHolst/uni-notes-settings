@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/RLS Adaptive Filters.md",
-                "mode": "source",
+                "file": "Notes/Parametric PSD Estimation.md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "RLS Adaptive Filters"
+              "title": "Parametric PSD Estimation"
             }
           }
         ]
@@ -201,6 +201,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "obsidian-excalidraw-plugin:Create new drawing": false,
       "bases:Create new base": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
@@ -215,6 +216,9 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
+    "Notes/Parametric vs non-parametric Models.md",
+    "HOME.md",
+    "Notes/RLS Adaptive Filters.md",
     "Notes/Wiener Filter.md",
     "Notes/LMS Adaptive Filters.md",
     "Notes/Non-paramtric PSD Estimation.md",
@@ -241,9 +245,6 @@
     "External/Jacob's Notes/Signalbehandling/Impuls invariant z-transformation.md",
     "External/Jacob's Notes/Signalbehandling/IIR Filtre (Infinite Impulse Response).md",
     "External/Jacob's Notes/Signalbehandling/Filtertransformationer.md",
-    "External/Jacob's Notes/Signalbehandling/Filteroverføringsfunktioner.md",
-    "External/Jacob's Notes/Signalbehandling/Fejlmuligheder i FFT.md",
-    "External/Jacob's Notes/Signalbehandling/Fast Fourier Transform.md",
     "External/Jacob's Notes/Signalbehandling/FIR Filtre",
     "External/Jacob's Notes/Signalbehandling",
     "External/Jacob's Notes/Scientific Method/Slides/Lecture 02 - Scientific presentation.pdf",
